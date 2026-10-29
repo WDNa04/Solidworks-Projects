@@ -24,6 +24,10 @@ I documented the entire modeling process in a timelapse video. Check it out!
 https://youtu.be/ymD3FSgqLfM
 
 📸 **Final Look of Today**
+<img alt="Screenshot 2026-10-11 210312" src="https://github.com/user-attachments/assets/aff77bf4-85e3-4f84-aa9f-3c733d9376bf" />
+<img alt="Screenshot 2026-10-11 210353" src="https://github.com/user-attachments/assets/bbe1fa67-33ed-4d57-8694-123a4ff04239" />
+<img alt="Screenshot 2026-10-11 210414" src="https://github.com/user-attachments/assets/26e1b286-3c87-42a8-8cdd-a02495933a6e" />
+<img alt="Screenshot 2026-10-11 210334" src="https://github.com/user-attachments/assets/f09c1a8b-f113-42d8-87a9-c04301cea41d" />
 
 ## 💭 Reflection
 
