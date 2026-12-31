@@ -6,9 +6,11 @@
 ## 1. Research Objective
 The objective of this project is to `investigate the aerodynamic characteristics of a custom-designed motorsport rear wing and identify a wing profile that provides an advantageous balance between downforce generation and aerodynamic drag at an operating velocity of 100km/h`. \
 Initially, aerodynamic efficiency was selected as the primary optimization criterion:
+
 $$
 \eta = \frac{|C_L|}{C_D}
 $$
+
 where $C_L$ and $C_D$ represent the lift and drag coefficients, respectively.\
 However, as the investigation progressed, I began questioning whether maximizing aerodynamic efficiency alone would necessarily produce the most adequate rear wing for motorsport applications. `While minimizing drag is important for straight-line performance, generating downforce is vital to improving tire performance and increasing cornering performance.`\
 Therefore, the investigation evolved from `maximizing aerodynamic efficiency alone to examining the trade-off between downforce and drag.`
@@ -26,6 +28,7 @@ My initial intention was to use an established NACA airfoil as the baseline geom
 To maintain a manageable experimental scope, I `reduced the geometry to four independent design variables`.
 
 **Figure 1. Baseline custom airfoil profile and geometric constraints**
+<img alt="standard shape" src="https://github.com/user-attachments/assets/2fd7d7b2-209c-47a8-8be4-1f4d978762db" />
 
 ### 2.2 Independent Design Variables
 | Parameter | Description | Investigation Range |
@@ -95,6 +98,25 @@ $$
 📁 **Full Simulation Results:** [View What If Analysis Folder](<What If Analysis/>)
 
 **Figures 2–5. Aerodynamic efficiency against each geometric parameter.**
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/7971f0fc-7448-4922-8f24-3dd3f5e56c2c" alt="Efficiency Graph 1" width="100%">
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/f03f1500-65a2-40c5-b012-f684422b9448" alt="Efficiency Graph 2" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/457a1c06-2b90-4295-b54e-2c873e59f4cd" alt="Efficiency Graph 3" width="100%">
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/b7d6c815-b11e-415e-9021-f8f695c89510" alt="Efficiency Graph 4" width="100%">
+    </td>
+  </tr>
+</table>
 
 The resulting scatterplots `did not reveal a clear monotonic relationship between any individual parameter and aerodynamic efficiency`. \
 Across the investigated configurations, efficiency values were concentrated within a relatively narrow range of approximately 5.26–5.31. Despite substantial variations in the geometric parameters, the observed differences in aerodynamic efficiency were comparatively small. This was unexpected. I initially anticipated that changes in leading-edge and trailing-edge geometries would produce more distinguishable trends in aerodynamic performance. However, the results suggest that the relationship between geometry and aerodynamic efficiency may be more complex than initially assumed.
@@ -197,6 +219,7 @@ This finding was unexpected, as I had anticipated that the more comprehensive, m
 An additional unexpected observation emerged from the velocity cut plot of Design Point 4.
 
 **Figure 6. Velocity magnitude cut plot of Entryup Design Point 4 (0.08 m).**
+<img alt="Cut Plot 1  Design Point 4" src="https://github.com/user-attachments/assets/e10d6b8a-e0a7-48a9-8952-0907453350e3" />
 
 The plot illustrates the velocity magnitude distribution around the airfoil, with a freestream velocity of approximately 27.78 m/s.
 
@@ -277,4 +300,16 @@ Initially, these findings were confusing. However, they encouraged me to questio
 
 Although the current investigation has not established a definitive optimal rear-wing profile, it has provided a foundation for further research and revealed several important areas for improvement. Moving forward, I intend to place greater emphasis on interpreting the underlying aerodynamic mechanisms, validating numerical results, and developing a more systematic optimization procedure. Ultimately, I believe that the process of questioning unexpected results, identifying methodological weaknesses, and refining my approach is one of the most valuable aspects of this project.
 
+## 10. Hand-Written Notes
+
+<table>
+  <tr>
+    <td width="50%">
+      <img alt="KakaoTalk_20261231_174334963" src="https://github.com/user-attachments/assets/90932ab0-424a-41f8-836b-282fcb233df7" />
+    </td>
+    <td width = "50%">
+      <img alt="KakaoTalk_20261231_174334963_02" src="https://github.com/user-attachments/assets/4475b527-59ed-4fe6-b09e-4d2739ca705e" />
+    </td>
+  </tr>
+</table>
 
