@@ -147,10 +147,10 @@ I therefore explored an alternative optimization criterion:
 **Maximize downforce while maintaining drag below an acceptable threshold.**
 
 The optimization objective was thus defined as `maximizing the downforce
-coefficient while maintaining a drag coefficient below 0.0483`:
+coefficient or the absolute value of lift coefficient while maintaining a drag coefficient below 0.0483`:
 
 $$
-\max C_{\mathrm{downforce}}
+\max {|C_{\mathrm{L}}|}
 $$
 
 Subject to:
