@@ -11,5 +11,5 @@ As this is my first independent research project with no guidance, I recognize t
 
 | Day | Progress | Link |
 |-----|----------|------|
-| Reflection 1 | Nose & Main Body | [View](Reflections/Reflection_1.md) |
+| Reflection 1 | Initial Parametric Study | [View](Reflections/Reflection_1.md) |
 
