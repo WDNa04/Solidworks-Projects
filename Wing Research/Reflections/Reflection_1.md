@@ -58,12 +58,15 @@ The first stage of the investigation aimed to `determine how individual geometri
 ### 3.2 Methodology
 SolidWorks Flow Simulation was used to calculate the aerodynamic forces acting on the wing at a freestream velocity of 100km/h.\
 The drag and lift coefficients were calculated using: 
+
 $$
 C_D = \frac{F_D}{\frac{1}{2}\rho V^2 A_{\mathrm{ref}}}
 $$
+
 $$
 C_L = \frac{F_L}{\frac{1}{2}\rho V^2 A_{\mathrm{ref}}}
 $$
+
 The reference area was defined as:
 
 $$
