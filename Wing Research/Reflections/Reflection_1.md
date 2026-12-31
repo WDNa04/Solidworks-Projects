@@ -95,7 +95,7 @@ $$
 
 ### 3.3 Results and Observations
 
-📁 **Full Simulation Results:** [View What If Analysis Folder](<What If Analysis/>)
+📁 **Full Simulation Results:** [View What If Analysis Folder](<../What If Analysis/>)
 
 **Figures 2–5. Aerodynamic efficiency against each geometric parameter.**
 
@@ -164,7 +164,7 @@ while limiting the aerodynamic drag penalty`. The constraint value was determine
 
 ### 4.3 Results
 
-📁 **Full Simulation Results:** [View Design of Experiments (DOE) Folder](<DOE/>)
+📁 **Full Simulation Results:** [View DOE Folder](<../DOE/>)
 
 The DOE identified the following candidate configuration as its preferred design.
 
